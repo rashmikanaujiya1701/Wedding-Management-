@@ -1,0 +1,7 @@
+{
+  "name": "Indian Wedding",
+  "description": "Comprehensive Indian wedding management suite for guest RSVPs, table seat planner, multi-day budget tracker, vendor coordination, offline venue mode, shared photo gallery, and real-time dashboard analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
